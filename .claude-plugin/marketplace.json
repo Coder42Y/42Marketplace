@@ -51,15 +51,6 @@
       }
     },
     {
-      "name": "elder-blessing-comments",
-      "source": "./skills/elder-blessing-comments",
-      "description": "Use when the user wants Chinese social media blessing comments, Douyin/Xiaohongshu/WeChat ",
-      "version": "1.0.0",
-      "author": {
-        "name": "Coder42Y"
-      }
-    },
-    {
       "name": "submit-gitlab-mr",
       "source": "./skills/submit-gitlab-mr",
       "description": "Use when the user wants to prepare, submit, create, or update a merge request for the curr",
