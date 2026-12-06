@@ -123,7 +123,6 @@ A shared format does not mean zero dependencies. Check each skill's README for c
 - 🎨 [design-html](./skills/design-html/) — Turn an idea into an Anthropic warm-tone design HTML document.
 - 🗓️ [daily-report](./skills/daily-report/) — **Claude Code**: turn a day of sessions into a standup report HTML you can read out in the meeting; agrees on the outline before writing. Output is in Chinese. `beta`
 - ✍️ [zhihu-notes](./skills/zhihu-notes/) — Generate Zhihu-style long-form articles.
-- 🌺 [elder-blessing-comments](./skills/elder-blessing-comments/) — Generate elder-style Chinese blessing comments.
 - 🔀 [submit-gitlab-mr](./skills/submit-gitlab-mr/) — Submit GitLab merge requests with glab CLI.
 - 🧮 [algo-solver](./skills/algo-solver/) — Explain algorithms with Python 3 and Java solutions.
 - 📱 [xhs-image-gen](./skills/xhs-image-gen/) — Generate Xiaohongshu image cards. `beta`
