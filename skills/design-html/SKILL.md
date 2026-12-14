@@ -116,6 +116,17 @@ python3 <本 skill 目录>/scripts/build.py design.src.html --shot
 - 颜色只用来表达语义,不用来装饰;层次靠 1px 细线和留白来分,不用阴影
 - 只做浅色主题。不用脉冲、hover 上浮这类装饰动效
 
+折叠问答默认用 `.faq`。同组问题放在同一个容器内,每题一个 `<details>`,问题放在 `<summary>` 的 `<span>` 里,答案用一个 `<div>` 包住。每组从 01 自动编号,右侧自动显示「展开 / 收起」,不要手写编号、箭头或按钮。需要默认展开的题加 `open`,关键结论仍放正文。
+
+```html
+<div class="faq">
+  <details open>
+    <summary><span>两个 CLI 想做同一道题,怎么比较?</span></summary>
+    <div><p>从同一提交建立两个 Worktree,发相同要求,运行同一套测试,再对照 Diff 和测试结果。</p></div>
+  </details>
+</div>
+```
+
 ## 5. 移动端
 
 文档常被转发到飞书/微信,用手机打开。375px 宽度下必须可读,且页面整体不横向滚动。base.css 和图表已经处理好手机布局;你要注意的是手绘部分:
