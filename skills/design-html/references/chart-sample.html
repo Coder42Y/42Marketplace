@@ -57,6 +57,31 @@ strong { font-weight: 600; }
 blockquote, .callout { margin: 16px 0; padding: 12px 16px; background: var(--panel-2); border-left: 3px solid var(--border); }
 .callout.key { border-left-color: var(--accent); }
 
+/* 折叠问答:每组独立编号,答案与问题左对齐 */
+.faq { counter-reset: faq; margin: 16px 0; }
+.faq > details { counter-increment: faq; overflow-wrap: anywhere; }
+.faq > details > summary {
+  display: grid; grid-template-columns: 28px minmax(0, 1fr) auto;
+  align-items: center; gap: 12px; padding: 14px 0;
+  font-weight: 600; line-height: 1.55; cursor: pointer; list-style: none;
+}
+.faq > details > summary::-webkit-details-marker { display: none; }
+.faq > details > summary::before {
+  content: counter(faq, decimal-leading-zero); font: italic 18px Georgia, serif; color: var(--text-2);
+}
+.faq > details > summary::after {
+  content: "展开"; color: var(--accent); font-size: 13px; font-weight: 400; white-space: nowrap;
+}
+.faq > details[open] > summary::after { content: "收起"; }
+.faq > details[open] > summary::before, .faq > details > summary:hover { color: var(--accent); }
+.faq > details > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.faq > details > div {
+  margin: 0 0 10px 13px; padding-left: 25px; border-left: 2px solid var(--hl-strong);
+  max-width: 46em; font-size: 15px; line-height: 1.85;
+  color: color-mix(in srgb, var(--text) 62%, var(--text-2));
+}
+.faq > details > div > :last-child { margin-bottom: 0; }
+
 /* 卡片网格:窄屏自动单列 */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 16px 0; }
 .card { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 16px 18px; }
