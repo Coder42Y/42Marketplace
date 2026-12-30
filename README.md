@@ -120,6 +120,7 @@ git -C ~/42Marketplace pull --ff-only
 
 通用格式不代表没有外部依赖；请以各技能 README 的兼容性和前置条件为准。
 
+- 🪶 [quiet-ui](./skills/quiet-ui/) — 设计、精简和验证 Web 与桌面产品界面，保留真实状态与关键操作。 `beta`
 - 🎨 [design-html](./skills/design-html/) — 把 idea 沉淀成 Anthropic 暖色风设计说明 HTML。
 - 🗓️ [daily-report](./skills/daily-report/) — 把一天的 session 整理成能在例会上直接念的汇报 HTML，先对齐大纲再写。`beta`
 - ✍️ [zhihu-notes](./skills/zhihu-notes/) — 知乎风格长文生成。
