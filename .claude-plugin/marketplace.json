@@ -51,6 +51,15 @@
       }
     },
     {
+      "name": "quiet-ui",
+      "source": "./skills/quiet-ui",
+      "description": "设计、精简和验证 Web 与桌面产品界面，保留真实状态与关键操作",
+      "version": "0.1.0",
+      "author": {
+        "name": "Coder42Y"
+      }
+    },
+    {
       "name": "submit-gitlab-mr",
       "source": "./skills/submit-gitlab-mr",
       "description": "Use when the user wants to prepare, submit, create, or update a merge request for the curr",
